@@ -10,19 +10,27 @@ ProjectLens is a prompt, not a hosted service or automated scanner. It asks an A
 
 1. Open [PROMPT.md](PROMPT.md) and copy its contents.
 2. Replace the Project input with a repository URL, uploaded ZIP or accessible workspace path.
-3. Choose an analysis mode and optionally specify your audience or focus.
-4. Submit the prompt to an AI assistant with access to the project. Review its evidence and coverage ledger before relying on the report.
+3. Optionally specify investigation depth, reader knowledge, purpose, output format, focus or execution permission (unfilled placeholders use defaults).
+4. Submit the prompt to an AI assistant with access to the project. Review its evidence, coverage ledger and acceptance summary before relying on the report.
 
 For coding agents, open the project workspace first. For chat assistants, upload files or use a supported repository connection if URL access is insufficient. Never upload secrets or proprietary code without permission.
 
-## Analysis modes
+## Depth, audience and purpose
 
-| Mode | Best for |
+| Investigation depth | Best for |
 |---|---|
-| Quick | Orientation and initial review; intentionally partial |
-| Standard (default) | Comprehensive project understanding |
-| Deep | Detailed implementation and technical reference |
-| Onboarding | Learning where and how to make changes |
+| Quick | Orientation and initial review; intentionally sampled |
+| Standard (default) | Complete meaningful explanation across accessible first-party files |
+| Deep | Detailed engineering reference with expanded symbol tracing and appendix |
+
+Other controls are independent of depth:
+
+- **Reader knowledge:** `Beginner` (default), `Intermediate` or `Expert`
+- **Purpose:** `Understanding` (default), `Onboarding`, `Academic` or `Audit`
+- **Output:** `Markdown` (default), `Chat`, `PDF`, `HTML` or `DOCX`
+- **Execution permission:** `Static only` (default) or explicitly authorized isolated testing
+
+Legacy `Mode` and `Audience` inputs remain accepted (`Onboarding` mode maps to `Standard` depth and `Onboarding` purpose).
 
 ## What it covers
 
