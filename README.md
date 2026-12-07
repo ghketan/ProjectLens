@@ -8,10 +8,10 @@ ProjectLens is a prompt, not a hosted service or automated scanner. It asks an A
 
 ## Quick start
 
-1. Open [PROMPT.md](PROMPT.md) and copy its contents.
-2. Replace the Project input with a repository URL, uploaded ZIP or accessible workspace path.
-3. Optionally specify investigation depth, reader knowledge, purpose, output format, focus, execution permission or a prior evidence ledger/report to resume from (unfilled placeholders use defaults).
-4. Submit the prompt to an AI assistant with access to the project. Review its evidence, coverage ledger and acceptance gate results before relying on the report.
+1. Paste or attach [PROMPT.md](PROMPT.md) in an AI assistant (no editing of the file is required).
+2. Share a Git repository URL, attach a project ZIP/folder, or point to an accessible workspace path — either right away or when prompted.
+3. Choose investigation depth, reader knowledge, purpose, output format, focus, execution permission or a prior ledger/report to resume from, or simply say "use defaults."
+4. Review the assistant's evidence, coverage ledger and acceptance gate results before relying on the report.
 
 For coding agents, open the project workspace first. For chat assistants, upload files or use a supported repository connection if URL access is insufficient. Never upload secrets or proprietary code without permission.
 

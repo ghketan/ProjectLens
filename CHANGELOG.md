@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.2.1 — Interactive configuration (release candidate)
+- Added Section 0 (`Interactive initialization`) so users can upload or paste `PROMPT.md` without editing placeholders; the assistant collects missing settings in a single compact turn or starts immediately when core inputs/defaults are supplied.
+- Added activation safeguards distinguishing prompt activation from prompt review/editing, preventing mistaking `PROMPT.md` for a project archive, and forbidding fake UI controls when native selectors are unavailable.
+- Updated closing handoff instructions to apply interactive initialization before beginning investigation.
+- Cross-model validation remains pending.
+
 ## 1.2.0 — Structured Knowledge Edition (release candidate)
 - Added a five-stage execution pipeline (`Access and inventory`, `Evidence collection and knowledge map`, `Coverage decision and recovery`, `Explanation and canonical content`, `Editorial construction and rendering`) and explicit priority precedence.
 - Added `Resume from` input support and structured continuation metadata for multi-pass investigation on the same snapshot.
